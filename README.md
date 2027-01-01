@@ -281,6 +281,7 @@ A collection of DSA problems that made me question my life choices. Includes my 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/jxt1nn/dsa-log/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jxt1nn/dsa-log/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/jxt1nn/dsa-log/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/jxt1nn/dsa-log/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/jxt1nn/dsa-log/tree/master/0778-swim-in-rising-water) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/jxt1nn/dsa-log/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1631-path-with-minimum-effort](https://github.com/jxt1nn/dsa-log/tree/master/1631-path-with-minimum-effort) |
@@ -897,4 +898,8 @@ A collection of DSA problems that made me question my life choices. Includes my 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/jxt1nn/dsa-log/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jxt1nn/dsa-log/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
